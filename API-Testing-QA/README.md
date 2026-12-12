@@ -49,3 +49,23 @@ unexpected system behavior, and assessing AI integration.
 - Problem-solving
 - Attention to detail
 
+ ## Portfolio Contents
+
+| Section | Description |
+|---|---|
+| [Test Cases](./Test-Cases) | Manual test scenarios and execution results |
+| [Bug Reports](./Bug-Reports) | Structured defect reporting and analysis |
+| [API Design Review](./API-Design-Review) | API behavior and architectural evaluation |
+| [Documentation Review](./Documentation-Review) | Technical documentation and consistency analysis |
+| [AI Integration](./AI-Integration) | MCP integration and AI output validation |
+| [Supporting Evidence](./Supporting-Evidence) | Supporting test evidence |
+
+## Assessment Context
+
+This project represents a practical candidate technical
+assessment, not employment or an internship.
+
+All testing was performed manually. Findings reflect
+observations made during the assessment period.
+ 
+
