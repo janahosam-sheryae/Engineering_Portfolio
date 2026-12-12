@@ -1,44 +1,21 @@
 # Digital Design & FPGA Projects
 
-A collection of RTL design and FPGA implementation
-projects completed during my Digital Design Diploma.
+RTL design and FPGA implementation work completed
+during my Digital Design Diploma.
 
-## Projects
+## Spartan-6 DSP48A1
 
-### 1. SPI Slave with Single-Port RAM
-
-- FSM-based SPI slave and RAM interface.
-- Gray, One-Hot and Sequential FSM encoding comparison.
-- Functional verification using Verilog testbenches.
-- FPGA synthesis, timing analysis and implementation.
-
-[View Project](./SPI-Slave-with-RAM)
-
-### 2. Spartan-6 DSP48A1
-
-- RTL implementation of the DSP48A1 architecture.
+- Verilog RTL implementation of the DSP48A1 architecture.
 - Configurable pipelined arithmetic datapath.
-- Multiplication, addition and subtraction operations.
-- Functional simulation, synthesis and FPGA implementation.
-- Detailed technical documentation.
+- Functional verification and waveform analysis.
+- FPGA synthesis and implementation.
+- Static timing analysis and RTL linting.
 
 [View Project](./Spartan-6-DSP48A1)
 
-## Technical Skills
+## Tools & Technologies
 
 - Verilog HDL
-- RTL Design
-- Finite State Machines
-- FPGA Architecture
-- Pipelined Datapaths
-- Testbench Development
-- Functional Verification
-- Static Timing Analysis
-- RTL Linting
-
-## Tools
-
 - QuestaSim
 - QuestaLint
 - Xilinx Vivado
-
