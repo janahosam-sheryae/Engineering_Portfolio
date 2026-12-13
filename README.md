@@ -1,40 +1,93 @@
-# Engineering_Portfolio
-A collection of my engineering projects, software development, API testing, digital design, and verification experience.
-# Jana Hossam | Engineering Portfolio
+# Engineering Portfolio | Jana Hossam Sheryae
 
-## About Me
+Computer & Systems Engineering student at Ain Shams
+University with hands-on experience in software testing,
+API testing, digital verification, RTL design, and
+object-oriented programming.
 
-I am a Computer and Systems Engineering student interested in 
-software engineering, quality assurance, digital IC verification, 
-and AI-driven technologies.
+## Featured Projects
 
-I have completed diplomas in Digital Design and Digital Verification,
-with hands-on experience in API testing, technical documentation
-review, and software development.
+### 1. API Testing & Quality Assurance
+
+- API functional testing
+- Test case design and execution
+- Bug reporting and defect analysis
+- API design and documentation review
+- AI integration assessment
+
+[Explore Project](./API-Testing-QA)
+
+### 2. Digital Verification — UVM FIFO
+
+- SystemVerilog and UVM verification
+- Constrained-random testing
+- Self-checking verification environments
+- Scoreboards and reference models
+- Functional coverage and assertions
+
+[Explore Project](./Digital-Verification)
+
+### 3. Digital Design — Spartan-6 DSP48A1
+
+- Verilog RTL design
+- Pipelined arithmetic datapath
+- Functional simulation
+- FPGA synthesis and implementation
+- Static timing analysis and linting
+
+[Explore Project](./Digital-Design)
+
+### 4. C++ Software Development
+
+- Command-line and complex number calculator
+- Object-oriented programming
+- Input validation and error handling
+- Test case validation
+
+[Explore Project](./CPP-Projects)
 
 ## Technical Skills
 
-- Programming: C++, Java
-- Software Testing: API Testing, Functional Testing, Negative Testing
-- Tools: Postman, GitHub
-- Hardware: Digital Design, RTL Verification
-- Software Development: OOP, GUI Development
-- AI Integration: Model Context Protocol (MCP)
+**Software Testing & QA**
+- API Testing
+- Functional Testing
+- Test Case Design
+- Bug Reporting
+- Edge Case Analysis
+- Technical Documentation
 
-## Projects
+**Programming**
+- C++
+- Java
+- Object-Oriented Programming
 
-| Project | Focus Area |
-|---|---|
-| [API Testing & QA](./API-Testing-QA) | API testing and defect identification |
-| [Digital Verification](./Digital-Verification) | Hardware verification |
-| [Digital Design](./Digital-Design) | Digital logic and RTL design |
-| [Java GUI Application](./Java-GUI-Application) | Software development and OOP |
-| [Software Engineering](./Software-Engineering) | Requirements and system design |
-| [C++ Projects](./CPP-Projects) | Programming and problem-solving |
+**Digital Design & Verification**
+- Verilog
+- SystemVerilog
+- UVM
+- SystemVerilog Assertions
+- Functional Coverage
+- RTL and FPGA Design
 
-## Areas of Interest
+**Tools**
+- Postman
+- QuestaSim
+- QuestaLint
+- Xilinx Vivado
+- GitHub
 
-- Quality Assurance and Test Automation
-- Digital IC Verification
-- Software Engineering
-- Artificial Intelligence
+## Technical Training
+
+- Digital Verification Using SystemVerilog and UVM
+- Digital Design Using Verilog and FPGA Flow
+- Siemens Embedded Systems and AUTOSAR Coursework
+- ITI Frontend Web Development
+
+## Education
+
+B.Eng. in Computer & Systems Engineering
+Ain Shams University | 2023 – Present
+
+## Contact
+
+Email: Janahosamsheryae@gmail.com
